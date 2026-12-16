@@ -115,7 +115,7 @@ Premissas hipotéticas para modelagem:
 | CAPEX instalado | R$ 274,00 |
 | Payback simples | 6,85 meses |
 | Contribuição em 12 meses, antes de impostos/CAC | R$ 206,00 |
-| ROI simples em 12 meses sobre CAPEX | 75,9% |
+| ROI simples em 12 meses sobre CAPEX | 75,2% |
 
 Fórmulas:
 - margem mensal = mensalidade − OPEX;
